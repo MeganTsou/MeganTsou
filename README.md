@@ -3,7 +3,7 @@
 
 <p align="left">
 🔹 Specializing in <b>Digital VLSI Design</b>, with interests in low-power architectures, hardware optimization, and design automation.<br>
-🔹 Passionate about bridging <b>hardware and AI</b> through efficient and scalable circuit design.<br>
+🔹 Interested in <b>AI accelerators</b> and <b>hardware–software co-design</b> for efficient LLM inference, with a focus on Transformer attention and softmax acceleration.<br>
 </p>
 
 
